@@ -1,0 +1,65 @@
+.task {
+  max-width: 500px;
+  margin: 40px auto;
+  background-color: #e4cfcf;
+  padding: 10px;
+  border-radius: 3px;
+}
+
+.task h1 {
+  text-align: center;
+  color: #11030a;
+}
+
+.tasklist {
+  list-style: none;
+  padding: 0;
+}
+
+.tasklist li {
+  background-color: #fafafa;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.status-done {
+  color: green;
+}
+
+.status-not-done {
+  color: red;
+}
+
+.addtask {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.addtask input {
+  padding: 8px;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+.toggle-btn {
+  margin-left: 15px;
+  padding: 5px 10px;
+  border: none;
+  background-color: #ffffff;
+  color:  rgb(23, 3, 3);
+  border-radius: 5px;
+  cursor: pointer;}
+
+  .delete{
+  margin-left: 10px;
+  padding: 5px 10px;
+  background-color: #f44336;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
